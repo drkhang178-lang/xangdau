@@ -188,3 +188,26 @@ def layout(height: int = 260, **kw) -> dict:
 
 
 PLOT_CFG = {"displayModeBar": False, "responsive": True}
+
+
+# ----------------------------------------------------------------- chân trang bản quyền
+FOOTER = f"""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+.sign-bar {{ position: fixed; left: 0; right: 0; bottom: 0; height: 30px; z-index: 1000005; overflow: hidden;
+            pointer-events: none; background: {BODY}; box-shadow: 0 -4px 10px rgba(232,230,225,.9);
+            border-top: 1px solid {LINE}; }}
+.sign-bar span {{ position: absolute; top: 1px; white-space: nowrap; left: 100%;
+                 font: 24px/28px 'Great Vibes', 'Segoe Script', 'Brush Script MT', cursive; color: {CHAR};
+                 letter-spacing: .02em; animation: sign-run 28s linear infinite; }}
+.sign-bar span b {{ font-weight: 400; color: {ORANGE}; }}
+@keyframes sign-run {{ from {{ transform: translateX(0); }} to {{ transform: translateX(calc(-100vw - 100%)); }} }}
+@media (prefers-reduced-motion: reduce) {{ .sign-bar span {{ animation-duration: 45s; }} }}
+.block-container {{ padding-bottom: 4.5rem !important; }}
+</style>
+<div class="sign-bar"><span>Design by <b>Dr Khang</b></span></div>
+"""
+
+
+def footer():
+    st.html(FOOTER)

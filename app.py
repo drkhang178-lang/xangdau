@@ -15,6 +15,7 @@ from ui import f
 
 st.set_page_config(page_title="Giá xăng dầu Việt Nam · Dự báo", page_icon="⛽", layout="wide")
 ui.inject()
+ui.footer()
 
 CANDIDATES = {
     "RBOB": [["Brent"], ["RBOB"], ["Brent", "RBOB"]],
