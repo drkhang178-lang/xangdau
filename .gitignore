@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Bộ nhớ đệm lúc chạy (app tự tạo lại); bản dự phòng nằm ở data/vn_history_seed.json
+data/vn_history.json
+
+# Không cần cho app chạy
+design-demos/
+app_v1.py
+.claude/
+
+# Streamlit bí mật (nếu sau này có)
+.streamlit/secrets.toml

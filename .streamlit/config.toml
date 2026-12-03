@@ -1,0 +1,20 @@
+# Hướng C · Bảng đồng hồ (Dieter Rams / Braun): xám ấm vỏ máy, than chì, một màu cam nhấn
+[theme]
+base = "light"
+primaryColor = "#E2580F"
+backgroundColor = "#E8E6E1"
+secondaryBackgroundColor = "#F4F3F0"
+textColor = "#2A2A28"
+borderColor = "#CFCCC4"
+baseRadius = "10px"
+font = "'Times New Roman', Times, serif"
+codeFont = "'Times New Roman', Times, serif"
+
+[theme.sidebar]
+backgroundColor = "#2A2A28"
+secondaryBackgroundColor = "#3A3A37"
+textColor = "#D9D6CF"
+borderColor = "#444441"
+
+[browser]
+gatherUsageStats = false
